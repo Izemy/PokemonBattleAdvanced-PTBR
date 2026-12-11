@@ -6,13 +6,12 @@ Tradução e adaptação: **Izemy**. Feita com autorização da equipe do jogo. 
 
 ## Download
 
-Baixe o `.zip` em **[Releases](../../releases)**, extraia e abra `PokemonBattleAdvanced-0.7.2-PTBR.exe`.
-Deixe as DLLs na mesma pasta do `.exe`.
+Baixe o `PokemonBattleAdvanced-0.7.2-PTBR.exe` em **[Releases](../../releases)** e abra. É um arquivo só: as DLLs vão dentro do `.exe`.
 
 ## O que muda nesta versão
 
 - **Tradução completa:** diálogos, menus, interface, descrições e créditos. Nomes de Pokémon, golpes e habilidades ficam em inglês, como no jogo original.
-- **Executável único:** o jogo vem embutido no `.exe`.
+- **Executável único:** o jogo e as DLLs (WebRTC e Discord) vão dentro do `.exe`. Na primeira execução, as DLLs são copiadas para a pasta de dados do jogo, em `%APPDATA%`.
 - **Uso de CPU menor:** limite de 60 FPS, e 15 FPS quando a janela fica em segundo plano.
 - **Discord Rich Presence funcionando:** a build original não trazia as DLLs do MinGW (`libstdc++-6.dll`, `libgcc_s_seh-1.dll`, `libwinpthread-1.dll`) de que o plugin do Discord precisa.
 - **Controle:**
